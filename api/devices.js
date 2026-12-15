@@ -4,8 +4,9 @@ const FILE = "data/devices.json";
 const BRANCH = "main";
 
 export default async function handler(req, res) {
-  const ADMIN_KEY = process.env.ADMIN_KEY || "REDACTED";
-  if ((req.query.key || "") !== ADMIN_KEY) {
+  const ADMIN_KEY = process.env.ADMIN_KEY || "";
+  const keyOk = ADMIN_KEY.length > 0 && String(req.query.key || "") === ADMIN_KEY;
+  if (!keyOk) {
     res.status(403).json({ error: "forbidden" });
     return;
   }
