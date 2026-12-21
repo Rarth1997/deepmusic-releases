@@ -1,0 +1,1 @@
+{"updated":1797891145134,"entries":[{"id":"teste-telemetria","code":80,"name":"0.11.38","flavor":"admin","ts":1798000000000,"thread":"main","stack":"java.lang.RuntimeException: teste\n\tat teste.Classe.metodo(Classe.kt:1)","diag":"12:00:00 Player: teste"}]}
